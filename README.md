@@ -14,6 +14,21 @@ Windows x64 便携版 · 海克斯大乱斗 · 免费非商业社区项目
 
 发现新的签名版本时，选择「立即更新」「稍后提醒」或「跳过此版」。后台优先下载增量包，必要时使用完整包。更新会验证签名和文件完整性，保留 userdata，延后到非对局时安装并重新启动。请预留足够磁盘空间。旧程序备份存放在 .hex-update。若遇到联网问题，可改用完整便携包。
 
+## 版本时间线
+
+版本按开发顺序排列。1.5.2、1.6.0、1.6.1 为补发的历史版本，GitHub 显示实际公开时间。
+
+| 版本 | 主要变化 |
+| --- | --- |
+| [1.5.0](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.5.0) | 共享三卡同持统计，可在启动时同步数据 |
+| [1.5.1](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.5.1) | 增加签名验证和应用内更新，改进自动记牌 |
+| [1.5.2](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.5.2) | 用点击与画面变化判断选牌，按职责样本量校准队友评级 |
+| [1.6.0](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.6.0) | 增加本局战术、历史候选更正、双方阵容和乐队分析 |
+| [1.6.1](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.6.1) | 收录 79 位英雄的 178 条路线，可离线查流派、对比同一组候选 |
+| [1.6.2](https://github.com/Ricarchen/HexAssistant/releases/tag/v1.6.2) | 换用暗金界面，默认打开本局战术，优化窄窗口导航与选牌提示 |
+
+从 1.5.1、1.5.2、1.6.0 或 1.6.1 升到 1.6.2 时，在对局外点「设置」→「检查更新」→「立即更新」，无需逐版安装。1.5.1 优先下载约 8.9 MB 增量包，其他版本自动下载约 136 MB 完整包。如果旧版无法直连 GitHub，可按上方说明手动安装。
+
 ## 使用与更新
 
 - 主界面进入「搭配试算」，选择「三卡示例」。已有两张牌时，助手会匹配这位英雄的三卡同持记录。样本没有记录选牌顺序，胜率差异不能解释为选这张牌带来的收益。
